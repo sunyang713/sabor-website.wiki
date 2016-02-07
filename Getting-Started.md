@@ -155,7 +155,8 @@ Make a pull request, tag someone in a comment or poke someone on slack for revie
 
 
 
-
+#### Deployment
+When you're absolutely confident and ready to deploy your changes live, follow the instructions [here](https://github.com/sunyang713/sabor-website/wiki/Deployment).
 
 
 
