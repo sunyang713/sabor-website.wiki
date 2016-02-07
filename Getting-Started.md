@@ -1,15 +1,14 @@
-### Getting started
+# Getting started
 
 In order to be able to work on the website, you'll need to become familiar with a few things at minimum:
  - HTML/CSS
- - The UNIX Environment
+ - UNIX
+ - git
 
-The following is a basic runthrough of the two topics,
-
-#### HTML
+## HTML
 `HTML` stands for *hyper text markup language*. This is how website pages are 'programmed' or designed. A single file represents a single page - multiple files means multiple pages. `index.html` must be the name of your home page. Here is an example html file:
 
-##### index.html
+### index.html
 ```html
 <!DOCTYPE html>
 <html>
@@ -24,11 +23,11 @@ The following is a basic runthrough of the two topics,
 ```
 Any time you visit any website, google, facebook, Columbia.edu, your browser is downloading a file that looks like the one above. Your web-browser (chrome, safari, firefox) is then able to read the file and display the content with colors or whatever to you, the user. The angle bracketed characters surrounding the content are 'tags.' There are only a handful of tags that you really need to know, for example `<p>` is for simple text. `<h1>` is a 'heading' tag. `<div>` is just a virtual boxing tag (you'll use this a lot).
 
-#### CSS
+## CSS
 `CSS` stands for *Cascading Style Sheets*. `HTML` alone only defines organization and content. `CSS` allows you to add colors, create more sophisticated arrangments, adjust font styles, and much more. For example:
 
 
-##### my-custom-styles.css
+### my-custom-styles.css
 ```css
 .blue-stuff {
   font-color: blue;
@@ -40,7 +39,7 @@ Any time you visit any website, google, facebook, Columbia.edu, your browser is 
 }
 ```
 
-##### index.html
+### index.html
 ```html
 <!DOCTYPE html>
 <html>
@@ -60,7 +59,7 @@ Any time you visit any website, google, facebook, Columbia.edu, your browser is 
 You then indicate with `class` which tags have which styles. You can combine styles too with `class="blue-stuff my-box"`. Styling is a whole world of its own, so be sure to set aside a lot of time on any project dedicated to it.
 
 
-#### UNIX
+## UNIX
 Unix is a popular operating system, originally developed by Bell Laboratories in 1969, and written in the C programming language......
 
 Blah blah, the best way to understand is to use it. If you have a Mac, this is easy, simply open your 'terminal' application (it's built-in). If you're on windows, what I like to do is take the laptop/computer outside and place it carefully in the woods. Then buy a mac.
@@ -83,7 +82,13 @@ $ ls             # list all the files in this directory
 resume.pdf    essay2.docx    porn.txt    school-2016/
 ```
 
-You basically only need to know `cd` and `ls`.
+You basically only need to know `cd` and `ls` to start.
+
+## git
+'Git' is a version-control-system. It's a command-line tool designed to track your changes to your project and allow you and/or multiple people to work on multiple features simultaneously *safely*. This is extremely essential to a sane and productive working space.
+
+IMPORTANT: git and github are not the same! git is the *technology*, github is this website. `git` can exist solely on your computer. Github simply allows you to connect the git tool with an online repository, so you can put your code in the cloud for free.
+
 
 
 The remaining instructions for developing Sabor's website assumes you have reasonable familiarity with UNIX and HTML/CSS. The above briefing is not meant to be a tutorial for either topic, but simply to provide some context. There are a lot of good online tutorials, but in my opinion, following any online tutorial is exhausting and you forget everything within the day. You just gotta do it.
