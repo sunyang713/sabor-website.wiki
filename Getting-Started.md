@@ -94,7 +94,7 @@ One of the key features of `git` is branching. A branch is a copy of the origina
 
 
 
-### Your first time
+# Your first time
 Now we can get started. The following instructions will assume you have reasonable familiarity with UNIX, git, and HTML/CSS (beyond what was mentioned above!). The above briefing is not meant to be a tutorial for any of the topics, but simply to provide some context. There are a lot of good online tutorials, but in my opinion, following any online tutorial is exhausting and you forget everything within the day. You just gotta do it.
 
 You're going to download the entirety of the website to your computer so you can develop and work offline. You'll make your changes and test them incrementally. When you're ready and satisfied with your changes, you'll deploy it to the live website.
