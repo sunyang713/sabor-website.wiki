@@ -3,6 +3,7 @@
 In order to be able to work on the website, you'll need to become familiar with a few things at minimum:
  - HTML/CSS
  - The UNIX Environment
+
 The following is a basic runthrough of the two topics,
 
 #### HTML
