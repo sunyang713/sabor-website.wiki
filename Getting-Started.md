@@ -87,18 +87,17 @@ You basically only need to know `cd` and `ls` to start.
 ## git
 'Git' is a version-control-system. It's a command-line tool designed to track your changes to your project and allow you and/or multiple people to work on multiple features simultaneously *safely*. This is extremely essential to a sane and productive working space.
 
-IMPORTANT: git and github are not the same! git is the *technology*, github is this website. `git` can exist solely on your computer. Github simply allows you to connect the git tool with an online repository, so you can put your code in the cloud for free.
+One of the key features of `git` is branching. A branch is a copy of the original code. You can make changes, fix bugs, implement a new feature, and it won't affect the original code. That way, if you break something, it's not the end of the world. When you're done with your changes, you'd 'merge' your branch back to the 'master' branch.
 
-
-
-The remaining instructions for developing Sabor's website assumes you have reasonable familiarity with UNIX and HTML/CSS. The above briefing is not meant to be a tutorial for either topic, but simply to provide some context. There are a lot of good online tutorials, but in my opinion, following any online tutorial is exhausting and you forget everything within the day. You just gotta do it.
-
+>IMPORTANT: git and github are not the same! git is the *technology*, github is this website. `git` can exist solely on your computer. Github simply allows you to connect the git tool with an online repository, so you can put your code in the cloud for free.
 
 
 
 
 ### Your first time
-Now we can get started. You're going to download the entirety of the website to your computer so you can develop and work offline. You'll make your changes and test them incrementally. When you're ready and satisfied with your changes, you'll deploy it to the live website.
+Now we can get started. The following instructions will assume you have reasonable familiarity with UNIX, git, and HTML/CSS (beyond what was mentioned above!). The above briefing is not meant to be a tutorial for any of the topics, but simply to provide some context. There are a lot of good online tutorials, but in my opinion, following any online tutorial is exhausting and you forget everything within the day. You just gotta do it.
+
+You're going to download the entirety of the website to your computer so you can develop and work offline. You'll make your changes and test them incrementally. When you're ready and satisfied with your changes, you'll deploy it to the live website.
 
 Use your command prompt and navigate to a location where you'll want to store the files.
 
@@ -106,6 +105,57 @@ Use your command prompt and navigate to a location where you'll want to store th
 $ cd ~/workspace/
 ```
 
-Now you're going to use `git`.
+Now you're going to use `clone` command of `git`. This will download all of the files from the specified 'repository' to the current directory.
 
-Install node.js with which npm will come prepackaged: https://nodejs.org/en/
+```bash
+$ git clone https://github.com/sunyang713/sabor-website.git
+$ cd sabor-website/
+```
+
+Our project uses a lot of external libraries and packages. These would normally need to be downloaded manually, organized manually, and referenced manually. Instead, we use *npm* (node-package-manager) to take care of everything. You'll need to download node.js with which npm will come prepackaged: https://nodejs.org/en/
+
+You'll automatically get the `npm` command in your terminal now. Install the packages (this may take a minute or two):
+
+```bash
+$ npm install
+```
+
+Now run the `start` script to start the website.
+```bash
+$ npm start
+```
+
+This will run the a development server that will host the static website files (index.html, etc). Open `http://localhost:8080` in your web-browser.
+
+#### Making Changes
+
+*Make a new branch*. Name your branch the name of your new intended feature, prefixed with your initials and a slash.
+```
+$ git checkout -b js/my-new-feature
+```
+
+Make your changes. `commit` frequently. `git add`'s `-p` option is encouraged (interactive add). Commit messages should be in the imperative present tense.
+```
+$ git add -p
+...
+$ git add ./stuff/morestuff/my-untracked-file
+...
+$ git commit -m "Implement my new WORKING sub-feature-1"
+...
+$ git commit -m "Implement my new WORKING sub-feature-2"
+```
+
+
+When finished, push to a NEW branch on github.
+```
+$ git push -u origin js/my-new-feature
+```
+
+Make a pull request, tag someone in a comment or poke someone on slack for review. Merge and delete branch when done.
+
+
+
+
+
+
+
